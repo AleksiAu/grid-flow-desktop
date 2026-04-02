@@ -1,0 +1,6 @@
+PySide6>=6.5
+numpy>=1.24
+pandas>=2.0
+
+# Optional – enables PyPSA LPF engine (faster, more accurate)
+# pypsa>=0.26
